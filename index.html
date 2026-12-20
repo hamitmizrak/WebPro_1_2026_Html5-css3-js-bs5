@@ -33,7 +33,7 @@
 
     <!-- Bootstrap CSS v5.3.9: grid, navbar,buton, form -->
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
@@ -46,9 +46,111 @@
   <body>
     <noscript>Sorry, your browser does not support JavaScript!</noscript>
     <!-- start code -->
+    <!-- -->
 
+    <!-- Klavyeyle gezen kullanıcların doğrudan anaiçeriğe ulşamasını sağlar-->
+    <a class="skip-link" href="#ana-icerik">Ana içeriğe geç</a>
 
+    <!-- 1-HEADER : <nav> menü -->
+    <header class="site-header sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-light" aria-label="Ana menü">
+        <div class="container">
+          <!-- Marka adına tıkladığımda sayfanın başına götür -->
+          <a class="navbar-brand logo" href="#anasayfa">
+            <span class="logo-symbol">W</span>
+            Web
+            <span>Pro</span>
+          </a>
 
+          <!-- Kodlar Bootstrap ile küçüldüğünde ekranı açıp kapattığımda menü butonu oluşur -->
+          <button
+            class="navbar-toggler d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Menü aç veya kapat"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Menü bağlantıların olduğu yer ID değerlere göre gider ve bundan dolayıda biz buna SPA(Single PAge Application) -->
+          <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+              <li class="nav-item">
+                <a class="nav-link active" href="#anasayfa" aria-current="page">
+                  Ana Sayfa
+                  <span class="visually-hidden">(şimdiki)</span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#hakkimizda">Hakkımızda</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#hizmetler">Hizmetlerimiz</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#projeler">Projeler</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#sss">S.S.S</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#iletisim">İletişim</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  id="dropdownId"
+                  data-bs-toggle="dropdown"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Blog
+                </a>
+                <div class="dropdown-menu" aria-labelledby="dropdownId">
+                  <a class="dropdown-item" href="#">Eğitim</a>
+                  <a class="dropdown-item" href="#">Oyun</a>
+                </div>
+              </li>
+            </ul>
+            <li class="nav-item">
+              <a class="btn btn-primary ms-lg-4 mt-3 mt-lg-0" href="#iletisim">Teklif Al</a>
+            </li>
+
+            <form class="d-flex my-2 my-lg-0 ms-2">
+              <input class="form-control me-sm-2" type="text" placeholder="Arama için..." />
+              <button class="btn btn-outline-primary my-2 my-sm-0" type="submit">Arama</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- 4-MAIN -->
+
+    <!-- 2-FOOTER -->
+     <!-- footer.site-footer>div.container.d-flex.flex-column.flex-md-row.justify-content-between.align-items-center.gap-2>p.mb-0>strong{WebPro}+p.mb-0 -->
+     <footer class="site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">
+          <strong>WebPro</strong> -HTML5, CSS3, Javascript ve Bootstrap 5, eğitim projesi
+          <p class="mb-0"> &copy; <span id="yil">2026</span> | Hazırlayan: M.Sc Hamit Mızrak</p>
+        </p>
+      </div>
+     </footer>
+
+    <!-- 3-BACK TO TOP -->
+     <button id="basaDon" class="back-to-top" type="button" aria-label="Sayfanın Başına Dön"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/>
+</svg></button>
 
     <!-- end code -->
     <!-- Bootstrap JavaScript Bundle (includes Popper) -->
@@ -59,6 +161,6 @@
     ></script>
 
     <!-- External JS -->
-     <script src="./script.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>
