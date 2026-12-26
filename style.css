@@ -31,8 +31,13 @@ body {
   margin: 0;
   box-sizing: border-box;
 }
-/* ul {
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
+/* 
 
 ul li {
 }
@@ -207,6 +212,15 @@ section {
   border-radius: 18px;
   box-shadow: var(--image-box-shadow);
 }
+
+/* ================================================== */
+/* ==== MAIN ====================================== */
+#anasayfa {
+}
+#anasayfa h1 {
+  color: #05224d;
+}
+
 /* CARD */
 .light-section {
   background: #f5f9ff;
@@ -275,6 +289,53 @@ section {
   border-radius: 12px;
   font-size: 30px;
   margin-bottom: 18px;
+}
+
+/* Hakkımızda */
+#hakkimizda {
+  background-color: #1d3964;
+}
+#hakkimizda p,
+h1,
+span {
+  color: var(--beyaz);
+}
+
+.about-panel {
+  background-color: var(--beyaz);
+  padding: 30px;
+  border-radius: 17px;
+  border: 1ps solid #e0eaf7;
+}
+
+.about-panel h3 {
+  font-size: 22px;
+  margin-bottom: 17px;
+}
+
+.tech-list {
+  padding: 0;
+  margin: 0;
+}
+
+.tech-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #0b5ed7;
+}
+
+.tech-list li:last-child {
+  border-bottom: 0;
+}
+
+.tech-list strong {
+  color: var(--mavi);
+}
+
+.tech-list span {
+  color: var(--metin);
 }
 
 /* ================================================== */
