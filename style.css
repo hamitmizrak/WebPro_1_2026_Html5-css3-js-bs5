@@ -365,7 +365,7 @@ span {
   border-radius: 10px;
   background: var(--mavi);
   color: var(--beyaz);
-  box-shadow: 0 6px 20px var(--back-to-top);
+  box-shadow: 0 2px 5px var(--back-to-top);
   display: none44;
 }
 
