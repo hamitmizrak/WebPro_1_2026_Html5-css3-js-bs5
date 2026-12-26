@@ -29,7 +29,7 @@ body {
   margin: 0;
   box-sizing: border-box;
 }
-ul {
+/* ul {
 }
 
 ul li {
@@ -39,7 +39,7 @@ img {
 }
 
 a {
-}
+} */
 p {
   color: var(--metin);
   line-height: 1.7;
