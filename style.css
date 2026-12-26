@@ -13,6 +13,8 @@
   --nav-border: rgba(7, 40, 100, 0.6);
   --navbar-color: #1b66e6;
   --back-to-top: #123122;
+  --small-label-color: #d5e7ff;
+  --image-box-shadow: 0px 24px 45px rgba(235, 235, 32, 0.16);
 }
 
 html {
@@ -53,6 +55,48 @@ h3 {
 
 section {
   scroll-margin-top: 80px;
+}
+
+.btn-blue {
+  background: var(--mavi);
+  color: var(--beyaz);
+  border: 2px solid var(--mavi);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 9px;
+}
+
+.btn-blue:hover {
+  background: #0b4eb3;
+  border-color: #05224d;
+  color: var(--beyaz);
+}
+
+.btn-blue:focus {
+  background: #072450;
+  border-color: #114fab;
+  color: var(--beyaz);
+}
+
+.btn-outline-blue {
+  background: var(--beyaz);
+  color: var(--mavi);
+  border: 2px solid var(--mavi);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 9px;
+}
+
+.btn-outline-blue:hover {
+  background: var(--mavi);
+  color: var(--beyaz);
+  border-color: var(--mavi);
+}
+
+.btn-outline-blue:focus {
+  background: var(--acik-mavi);
+  color: var(--mavi);
+  border-color: var(--mavi);
 }
 
 /* Klavyeyle gezen kullanıcların doğrudan ana içeriğe ulşamasını sağlar */
@@ -121,20 +165,64 @@ section {
 
 /* ================================================== */
 /* ==== HEADER ====================================== */
+.hero-section {
+  padding: 105px 0 100px;
+  background: linear-gradient(125deg, #ffffff 0%, #edf5ff 54%, #1a74db 100%);
+}
 
+.small-label {
+  display: inline-block;
+  background: var(--small-label-color);
+  color: var(--mavi);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+}
 
+.hero-section h1 span {
+  color: var(--mavi);
+}
+
+.hero-section h1 {
+  font-size: clamp(35px 4vw, 58px);
+  list-style: 1.17;
+  letter-spacing: -1px;
+  margin: 22px 0;
+}
+
+.hero-text {
+  font-size: 18px;
+  max-width: 540px;
+}
+
+.hero-tags {
+  color: #235a9f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero-image {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: var(--image-box-shadow);
+}
+
+.section-space{
+  
+}
 
 /* ================================================== */
 /* ==== FOOTER ====================================== */
-.site-footer{
+.site-footer {
   background: var(--koyu-mavi);
-  color:var(--beyaz);
-  padding:30px 0;
-  font-size:14px;
+  color: var(--beyaz);
+  padding: 30px 0;
+  font-size: 14px;
 }
 
-.site-footer p{
-  color:var(--beyaz);
+.site-footer p {
+  color: var(--beyaz);
 }
 
 /* ================================================== */
@@ -161,8 +249,8 @@ section {
   transition: 1s all;
 }
 
-.back-to-top.show{
-  display:block;
+.back-to-top.show {
+  display: block;
 }
 
 /* ================================================== */
