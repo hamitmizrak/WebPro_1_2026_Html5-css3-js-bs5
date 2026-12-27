@@ -337,12 +337,76 @@
                     </details>
              </section>
 
-            <!--=====================================================-->
-            <!-- PROJECT -->
+    <!--=====================================================-->
+    <!-- PROJECT -->
 
             <!--=====================================================-->
             <!-- CONTACT -->
+              <section id="iletisim" class="section-space contact-section" aria-labelledby="iletisim-baslik">
+              <div class="container">
+                  <div class="row g-5 align-items-center">  
+                  <div class="col-lg-5">  
+                    <span class="section-kicker">İLETİŞİM</span>
+                    <h2 id="iletisim-baslik">Projenizi Birlikte Planlayalım</h2>
+                    <p>Lütfen Bize Yazınız.</p>
+                    </div>
 
+                     <div class="col-lg-7"> 
+                      <form action="" id="contactForm" class="contact-form">
+                        <div class="row g-3">
+
+                          <!-- AD SOYAD -->
+                          <div class="col-md-6">
+                            <label for="adSoyad" class="form-label">Ad Soyad</label>
+                            <input type="text" 
+                            class="form-control" 
+                            id="adSoyad" 
+                            name="adSoyad" 
+                            autocomplete="name" 
+                            required 
+                            minlength="2" 
+                            placeholder="Adınız Soyadınız" />
+                          </div>
+
+                            <!-- E-POSTA -->
+                          <div class="col-md-6">
+                            <label for="eposta" class="form-label">E-Posta</label>
+                            <input type="email" 
+                            class="form-control" 
+                            id="eposta" 
+                            name="eposta" 
+                            autocomplete="email" 
+                            required 
+                            placeholder="ornek@eposta.com" />
+                          </div>
+
+                           <!-- E-POSTA -->
+                          <div class="col-md-12">
+                            <label for="mesaj" class="form-label">Mesajınız</label>
+                            <textarea 
+                            class="form-control" 
+                            id="mesaj" 
+                            name="mesaj" 
+                            rows="5"
+                            minlength="10"
+                            required 
+                            placeholder="Proje fikrinizi kısaca yazınız."> </textarea>
+                          </div>
+
+                          <!-- BUTTON -->
+                          <div class="col-12">
+                            <button type="reset" class="btn btn-warning">Temizle</button>
+                            <button type="submit" class="btn btn-primary">Gönder</button>
+                          </div>
+                          </div>  <!-- end row -->
+
+                          <!-- Javascript tarafındna gelen mesaj bu alanda gösterilecek -->
+                          <p id="formSonuc" class="form-result mt-3 mb-0" role="status" aria-live="polite"></p>
+                      </form>
+                      </div> 
+                    </div>
+                  </div>
+             </section>
           </main>
           <!-- end main -->
 
