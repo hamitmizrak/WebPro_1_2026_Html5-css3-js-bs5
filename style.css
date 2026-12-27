@@ -537,7 +537,7 @@ span {
   background: var(--mavi);
   color: var(--beyaz);
   box-shadow: 0 2px 5px var(--back-to-top);
-  display: none44;
+  display: none;
 }
 
 #back-to-icon {
