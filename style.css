@@ -49,10 +49,9 @@ img {
 
 a {
   text-decoration: none;
-} 
+}
 
-
-a:hover{
+a:hover {
   text-decoration: underline;
 }
 
@@ -353,28 +352,33 @@ span {
 
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
-#hizmetler{
-
+#hizmetler {
 }
 
 .service-card {
-  padding:45px
+  padding: 45px;
 }
 
-.service-card a{
+.service-card a {
   display: inline-block;
-  margin-top:18px;
+  margin-top: 18px;
   color: var(--mavi);
   font-weight: 700;
 }
 
+.service-number {
+  display: block;
+  color: #96bcf1;
+  font-size: 29px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
 
-
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
-
 
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
