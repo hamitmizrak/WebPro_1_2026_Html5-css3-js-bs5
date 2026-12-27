@@ -172,7 +172,7 @@
             </section>
 
             <!-- Semantic Kartlar ve Bootstrap grid ile sıralanmalıdır. -->
-            <section class="light-section section-space " aria-labelledby="avantaj-baslik">
+            <section class="bg-section-white section-space " aria-labelledby="avantaj-baslik">
               <div class="container">
                 <div class="text-center section-heading">
                   <span class="section-kicker"> NEDEN WEBPRO?</span>
@@ -222,7 +222,7 @@
 
              <!--=====================================================-->
             <!-- HAKKIMIZDA -->
-            <section id="hakkimizda" class="section-space light-section" aria-labelledby="hakkimizda-baslik">
+            <section id="hakkimizda" class="section-space bg-section-light" aria-labelledby="hakkimizda-baslik">
               <div class="container">
                 <div class="row align-items-center g-4">
                   <!-- SOL -->
@@ -308,7 +308,7 @@
 
             <!--=====================================================-->
             <!-- S.S.S  -->
-            <section id="sss" class="section-space" aria-labelledby="sss-baslik">
+            <section id="sss" class="section-space mb-0 bg-section-light" aria-labelledby="sss-baslik">
               <div class="container faq-container">
                 
                 <!-- HİZMETLER -->
@@ -345,14 +345,14 @@
               <section id="iletisim" class="section-space contact-section" aria-labelledby="iletisim-baslik">
               <div class="container">
                   <div class="row g-5 align-items-center">  
-                  <div class="col-lg-5">  
+                  <div class="col-lg-6">  
                     <span class="section-kicker">İLETİŞİM</span>
                     <h2 id="iletisim-baslik">Projenizi Birlikte Planlayalım</h2>
                     <p>Lütfen Bize Yazınız.</p>
                     </div>
 
-                     <div class="col-lg-7"> 
-                      <form action="" id="contactForm" class="contact-form">
+                     <div class="col-lg-6"> 
+                      <form action="#" id="contactForm" class="contact-form">
                         <div class="row g-3">
 
                           <!-- AD SOYAD -->
@@ -401,7 +401,22 @@
                           </div>  <!-- end row -->
 
                           <!-- Javascript tarafındna gelen mesaj bu alanda gösterilecek -->
-                          <p id="formSonuc" class="form-result mt-3 mb-0" role="status" aria-live="polite"></p>
+                        
+                          <div
+                            class="alert alert-danger alert-dismissible fade show mt-3"
+                            role="alert"
+                            style="display: none44;"
+                          >
+                            <button
+                              type="button"
+                              class="btn-close"
+                              data-bs-dismiss="alert"
+                              aria-label="Close"
+                            ></button>
+                          
+                            <strong >Form Mesajı:</strong>   <p id="formSonuc" class="form-result mt-3 mb-0 " role="status" aria-live="polite"></p>
+                          </div>
+                          
                       </form>
                       </div> 
                     </div>
@@ -422,8 +437,8 @@
           </footer>
 
           <!-- 3-BACK TO TOP -->
-          <button id="basaDon" class="back-to-top" type="button" aria-label="Sayfanın Başına Dön">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+          <a href="#anasayfa" id="basaDon" class="back-to-top"  aria-label="Sayfanın Başına Dön">
+                <svg id="back-to-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
             <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5">
           </svg>
       </button>

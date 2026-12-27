@@ -229,6 +229,14 @@ section {
   color: #05224d;
 }
 
+.bg-section-light {
+  background: #eaf3ff;
+}
+
+.bg-section-white {
+  background: var(--beyaz);
+}
+
 /* ================================================== */
 /* ==== MAIN (CARD) ================================= */
 /* CARD */
@@ -305,12 +313,11 @@ section {
 /* ==== MAIN (HAKKIMIZDA) =========================== */
 /* Hakkımızda */
 #hakkimizda {
-  background-color: #1d3964;
 }
 #hakkimizda p,
 h1,
 span {
-  color: var(--beyaz);
+  color: var(--siyah);
 }
 
 .about-panel {
@@ -403,8 +410,38 @@ span {
 
 /* ================================================== */
 /* ==== MAIN (CONTACT) ============================== */
+#iletisim {
+}
 
+.contact-section {
+  margin-bottom: 2rem;
+}
 
+.contact-form {
+  background: var(--beyaz);
+  padding: 30px;
+  border: 17px;
+  box-shadow: 0 10px 30 rgba(0, 60, 130, 0.08);
+}
+
+.contact-form .form-label {
+  font-weight: 600;
+  font-size: 14px;
+}
+.contact-form .form-control {
+  padding: 11px 13px;
+  border-color: #d5e2f3;
+}
+
+.contact-form .form-control:focus {
+  border-color: #70a9ff;
+  box-shadow: 0 0 0 0.2rem rgba(11, 94, 215, 0.12);
+}
+
+#formSonuc {
+  font-weight: 600;
+  color: rgb(233, 82, 82);
+}
 
 /* ================================================== */
 /* ==== FOOTER ====================================== */
@@ -435,6 +472,11 @@ span {
   color: var(--beyaz);
   box-shadow: 0 2px 5px var(--back-to-top);
   display: none44;
+}
+
+#back-to-icon {
+  margin-left: 14px;
+  margin-top: 5px;
 }
 
 .back-to-top:hover {
