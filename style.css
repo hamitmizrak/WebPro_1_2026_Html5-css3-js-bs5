@@ -45,8 +45,17 @@ ul li {
 img {
 }
 
+*/
+
 a {
-} */
+  text-decoration: none;
+} 
+
+
+a:hover{
+  text-decoration: underline;
+}
+
 p {
   color: var(--metin);
   line-height: 1.7;
@@ -344,7 +353,20 @@ span {
 
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
+#hizmetler{
 
+}
+
+.service-card {
+  padding:45px
+}
+
+.service-card a{
+  display: inline-block;
+  margin-top:18px;
+  color: var(--mavi);
+  font-weight: 700;
+}
 
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
