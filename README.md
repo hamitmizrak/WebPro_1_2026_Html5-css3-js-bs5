@@ -1,319 +1,458 @@
 # One Pages Project
 
+## Project Technologies
 
-## Project 
----
-```sh 
-
-```
 ---
 
-## Project 
----
-```sh 
+```sh
+1- Html5
+2- Css3
+3- Bootstrap5
+4- Javascript
+5- SEO
 
-```
----
-
-## Project 
----
-```sh 
 
 ```
+
 ---
 
-## Project 
+## Plugin
+
 ---
-```sh 
+
+```sh
+1- Prettier -> Code Formatter
+Settings -> Editor: Default Formatter-> Prettier Code Formatter
+```
+
+---
+
+## Project
+
+---
+
+```sh
 
 ```
+
 ---
 
-## Project 
----
-```sh 
+## Project
 
-```
 ---
 
-## Project 
----
-```sh 
+```sh
 
 ```
+
 ---
 
-## Project 
----
-```sh 
+## Project
 
-```
 ---
 
-## Project 
----
-```sh 
+```sh
 
 ```
+
 ---
 
-## Project 
----
-```sh 
+## Project
 
-```
 ---
 
-## Project 
----
-```sh 
+```sh
 
 ```
+
 ---
 
-## Project 
----
-```sh 
+## Project
 
-```
 ---
 
-## Project 
----
-```sh 
+```sh
 
 ```
+
 ---
 
-## Project 
----
-```sh 
+## Project
 
-```
 ---
 
-## Project 
----
-```sh 
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
-## Project 
+## Project
+
 ---
-```sh 
+
+```sh
 
 ```
+
 ---
 
+## Project
 
+---
+
+```sh
+
+```
+
+---
+
+## Project
+
+---
+
+```sh
+
+```
+
+---
+
+## Project
+
+---
+
+```sh
+
+```
+
+---
+
+## Project
+
+---
+
+```sh
+
+```
+
+---
+
+## Project
+
+---
+
+```sh
+
+```
+
+---
+
+## Project
+
+---
+
+```sh
+
+```
+
+---

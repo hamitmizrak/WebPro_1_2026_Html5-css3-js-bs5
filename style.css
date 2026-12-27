@@ -375,7 +375,28 @@ span {
 }
 
 /* ================================================== */
-/* ==== MAIN (HİZMETLER) ============================ */
+/* ==== MAIN (SSS) ================================== */
+.faq-container {
+  max-width: 850px;
+}
+
+.faq-item {
+  background: var(--beyaz);
+  border-radius: 10px;
+  padding: 18px 21px;
+  margin-bottom: 11px;
+  border: 1px solid #c6cedb;
+  box-shadow: 1px 1px 4px 1px rgba(0, 0, 0, 0.9);
+}
+
+.faq-item .summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.faq-item p {
+  margin: 12px 0;
+}
 
 /* ================================================== */
 /* ==== MAIN (HİZMETLER) ============================ */
